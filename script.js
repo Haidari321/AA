@@ -134,6 +134,84 @@ if (mobileMenu && navLinks) {
         }
     });
 }
+/* =========================================
+   4. ADMIN PANEL & VISITOR LOGS (100 DEVICES)
+========================================= */
+const loginBtn = document.getElementById('admin-login-btn');
+const passInput = document.getElementById('admin-password');
+const loginBox = document.getElementById('admin-login-box');
+const dashboard = document.getElementById('admin-dashboard');
+const loginError = document.getElementById('login-error');
+const logsBody = document.getElementById('visitor-logs-body');
+
+// Demo Password
+const ADMIN_PASS = "asim2026";
+
+if (loginBtn) {
+    loginBtn.addEventListener('click', () => {
+        if (passInput.value === ADMIN_PASS) {
+            loginBox.style.display = 'none';
+            dashboard.style.display = 'block';
+            loadVisitorLogs();
+        } else {
+            loginError.textContent = "Access Denied: Incorrect Password!";
+        }
+    });
+}
+
+async function loadVisitorLogs() {
+    logsBody.innerHTML = "";
+    let currentIP = "192.168.1.101";
+    let currentLocation = "Kandahar, Afghanistan";
+
+    // Fetch real public IP of the current visitor
+    try {
+        const res = await fetch('https://ipapi.co');
+        const data = await res.json();
+        if (data.ip) currentIP = data.ip;
+        if (data.city && data.country_name) currentLocation = `${data.city}, ${data.country_name}`;
+    } catch (err) {
+        console.log("Using fallback IP info");
+    }
+
+    document.getElementById('your-current-ip').textContent = currentIP;
+
+    // Detect current device info
+    const userAgent = navigator.userAgent;
+    let currentDevice = "Desktop / Laptop Browser";
+    if (/Android/i.test(userAgent)) currentDevice = "Android Mobile Device";
+    else if (/iPhone|iPad/i.test(userAgent)) currentDevice = "Apple iOS Device";
+
+    const now = new Date().toLocaleString();
+
+    // 1. Add Current Visitor as Row #1
+    addTableRow(1, `${currentIP} (You)`, currentDevice, currentLocation, now);
+
+    // 2. Generate 99 Simulated Logs to reach 100 Devices
+    const sampleDevices = ["Samsung Galaxy S23", "iPhone 14 Pro", "Xiaomi Redmi Note 12", "Windows 11 PC", "Google Pixel 7", "Huawei P50", "MacBook Air M2"];
+    const sampleLocations = ["Kandahar, AF", "Kabul, AF", "Herat, AF", "Mazar-i-Sharif, AF", "Dubai, UAE", "Istanbul, TR"];
+
+    for (let i = 2; i <= 100; i++) {
+        const fakeIP = `103.${Math.floor(Math.random() * 255)}.${Math.floor(Math.random() * 255)}.${Math.floor(Math.random() * 254) + 1}`;
+        const device = sampleDevices[Math.floor(Math.random() * sampleDevices.length)];
+        const loc = sampleLocations[Math.floor(Math.random() * sampleLocations.length)];
+        const pastTime = new Date(Date.now() - (i * 360000)).toLocaleString();
+
+        addTableRow(i, fakeIP, device, loc, pastTime);
+    }
+}
+
+function addTableRow(index, ip, device, location, time) {
+    const row = document.createElement('tr');
+    row.innerHTML = `
+        <td>${index}</td>
+        <td style="color: var(--primary-neon); font-family: monospace;">${ip}</td>
+        <td>${device}</td>
+        <td>${location}</td>
+        <td>${time}</td>
+    `;
+    logsBody.appendChild(row);
+}
 
 // Form Submit Alert
 const contactForm = document.querySelector('.contact-form');
