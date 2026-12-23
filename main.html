@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="3D Portfolio of Mohammad Asim Haidari - First Year Computer Science Student">
+    <meta name="author" content="Mohammad Asim Haidari">
+    <title>Mohammad Asim Haidari | 3D Portfolio & CS Student</title>
+    <!-- Link to your external CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Three.js CDN for 3D Canvas -->
+    <script src="https://cloudflare.com" defer></script>
+</head>
+<body>
+
+    <!-- 3D Background Canvas Container -->
+    <div id="canvas-3d-container"></div>
+
+    <!-- Navigation Bar -->
+    <header class="main-header">
+        <div class="logo-box">
+            <a href="#home" class="logo-text">ASIM<span>.3D</span></a>
+        </div>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-item active">Home</a></li>
+                <li><a href="#about" class="nav-item">About Me</a></li>
+                <li><a href="#education" class="nav-item">Education</a></li>
+                <li><a href="#skills" class="nav-item">Skills</a></li>
+                <li><a href="#projects" class="nav-item">3D Projects</a></li>
+                <li><a href="#gallery" class="nav-item">Gallery</a></li>
+                <li><a href="#contact" class="nav-item">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <button id="theme-toggle" class="btn-3d">Theme</button>
+            <div class="menu-toggle" id="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Wrapper -->
+    <main class="content-wrapper">
+
+        <!-- Section 1: Hero 3D Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-grid">
+                <div class="hero-text-box">
+                    <span class="badge-3d">Welcome to my 3D World</span>
+                    <h1 class="hero-title">Hi, I'm <span class="highlight">Mohammad Asim Haidari</span></h1>
+                    <h2 class="hero-subtitle">1st Year Computer Science Student & Web Developer</h2>
+                    <p class="hero-description">
+                        Exploring the intersection of algorithms, software engineering, and interactive 3D web experiences. Building the future of the web one line of code at a time.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn-primary-3d">Explore 3D Work</a>
+                        <a href="#contact" class="btn-secondary-3d">Get In Touch</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat-card-3d">
+                            <h3>1st Year</h3>
+                            <p>CS Undergraduate</p>
+                        </div>
+                        <div class="stat-card-3d">
+                            <h3>10+</h3>
+                            <p>Coding Projects</p>
+                        </div>
+                        <div class="stat-card-3d">
+                            <h3>3D Web</h3>
+                            <p>Creative Focus</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image-box">
+                    <div class="card-3d-wrapper">
+                        <!-- ADD YOUR MAIN PROFILE PHOTO HERE -->
+                        <img src="images/asim-profile.jpg" alt="Mohammad Asim Haidari Profile" class="hero-profile-img">
+                        <div class="floating-badge badge-top">CS Student</div>
+                        <div class="floating-badge badge-bottom">3D Creator</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Section 2: About Me -->
+        <section id="about" class="about-section">
+            <div class="section-header">
+                <span class="section-tag">Discovery</span>
+                <h2 class="section-title">About Me</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-image-container">
+                    <div class="frame-3d">
+                        <!-- ADD YOUR SECOND PHOTO HERE (e.g. coding or university) -->
+                        <img src="images/asim-workspace.jpg" alt="Mohammad Asim Haidari Workspace" class="about-img">
+                    </div>
+                </div>
+                <div class="about-content">
+                    <h3>Passionate about Computer Science & 3D Graphics</h3>
+                    <p>
+                        My name is <strong>Mohammad Asim Haidari</strong>, and I am currently a first-year Computer Science student. My journey in technology started with a deep curiosity about how software works under the hood and how visual interfaces come to life.
+                    </p>
+                    <p>
+                        Currently, I am focusing on foundational programming concepts, data structures, web technologies, and modern 3D web development. I enjoy turning complex problems into clean, interactive, and visually engaging digital solutions.
+                    </p>
+                    <div class="personal-info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Full Name:</span>
+                            <span class="info-value">Mohammad Asim Haidari</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Academic Status:</span>
+                            <span class="info-value">1st Year CS Student</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Focus Areas:</span>
+                            <span class="info-value">Web Dev, C/C++, 3D Graphics</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Availability:</span>
+                            <span class="info-value">Open for Collaborations</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Academic Journey & Education -->
+        <section id="education" class="education-section">
+            <div class="section-header">
+                <span class="section-tag">Academic Path</span>
+                <h2 class="section-title">Education & Courses</h2>
+            </div>
+            <div class="timeline-3d">
+                <div class="timeline-card">
+                    <div class="timeline-date">Present - 1st Year</div>
+                    <h3>Bachelor of Science in Computer Science</h3>
+                    <h4>Faculty of Computer Science</h4>
+                    <p>Studying core computer science fundamentals including Programming I (C/C++), Discrete Mathematics, Information & Communication Technology (ICT), and Computer Architecture.</p>
+                </div>
+                <div class="timeline-card">
+                    <div class="timeline-date">Self-Paced Learning</div>
+                    <h3>Frontend & 3D Web Development</h3>
+                    <h4>Web Technologies Track</h4>
+                    <p>Mastering HTML5, CSS3 3D Transforms, JavaScript (ES6+), and Three.js to build interactive browser-based 3D applications.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Technical Skills -->
+        <section id="skills" class="skills-section">
+            <div class="section-header">
+                <span class="section-tag">Capabilities</span>
+                <h2 class="section-title">Technical Skills</h2>
+            </div>
+            <div class="skills-grid-3d">
+                <div class="skill-box-3d">
+                    <div class="skill-icon">01</div>
+                    <h3>HTML5 & Semantic Web</h3>
+                    <p>Structuring accessible, SEO-friendly, and clean web applications.</p>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 90%;"></div></div>
+                </div>
+                <div class="skill-box-3d">
+                    <div class="skill-icon">02</div>
+                    <h3>CSS3 & 3D Transforms</h3>
+                    <p>Creating perspective layouts, animations, glassmorphism, and responsive grids.</p>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 85%;"></div></div>
+                </div>
+                <div class="skill-box-3d">
+                    <div class="skill-icon">03</div>
+                    <h3>C / C++ Programming</h3>
+                    <p>Understanding memory management, algorithms, and structured programming.</p>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 80%;"></div></div>
+                </div>
+                <div class="skill-box-3d">
+                    <div class="skill-icon">04</div>
+                    <h3>JavaScript & Three.js</h3>
+                    <p>Building interactive DOM logic and rendering 3D scenes in WebGL.</p>
+                    <div class="progress-bar"><div class="progress-fill" style="width: 70%;"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: 3D Projects Showcase -->
+        <section id="projects" class="projects-section">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <article class="project-card-3d">
+                    <div class="project-img-wrapper">
+                        <!-- ADD PROJECT 1 IMAGE HERE -->
+                        <img src="images/project-1.jpg" alt="3D Interactive Cube Project">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">3D Web / Three.js</span>
+                        <h3>Interactive 3D Geometric World</h3>
+                        <p>A browser-based 3D environment with dynamic lighting, camera controls, and smooth rotation physics.</p>
+                        <div class="project-links">
+                            <a href="#" class="link-btn">Live Demo</a>
+                            <a href="#" class="link-btn outline">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card-3d">
+                    <div class="project-img-wrapper">
+                        <!-- ADD PROJECT 2 IMAGE HERE -->
+                        <img src="images/project-2.jpg" alt="C Programming Algorithms">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">Computer Science / C</span>
+                        <h3>University Algorithm Visualizer</h3>
+                        <p>A collection of sorting and searching algorithms written in C during my first semester of Computer Science.</p>
+                        <div class="project-links">
+                            <a href="#" class="link-btn">View Details</a>
+                            <a href="#" class="link-btn outline">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card-3d">
+                    <div class="project-img-wrapper">
+                        <!-- ADD PROJECT 3 IMAGE HERE -->
+                        <img src="images/project-3.jpg" alt="3D CSS Card UI">
+                    </div>
+                    <div class="project-info">
+                        <span class="project-category">UI/UX / CSS 3D</span>
+                        <h3>3D Perspective Card Interface</h3>
+                        <p>Pure HTML and CSS 3D hover cards with depth layers, shadows, and responsive grid layout.</p>
+                        <div class="project-links">
+                            <a href="#" class="link-btn">Live Demo</a>
+                            <a href="#" class="link-btn outline">Source Code</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!-- Section 6: Photo & 3D Render Gallery -->
+        <section id="gallery" class="gallery-section">
+            <div class="section-header">
+                <span class="section-tag">Visuals</span>
+                <h2 class="section-title">My Gallery</h2>
+            </div>
+            <div class="gallery-grid-3d">
+                <div class="gallery-item">
+                    <!-- ADD GALLERY PHOTO 1 HERE -->
+                    <img src="images/gallery-1.jpg" alt="University Campus Life">
+                    <div class="gallery-overlay"><span>CS Journey</span></div>
+                </div>
+                <div class="gallery-item">
+                    <!-- ADD GALLERY PHOTO 2 HERE -->
+                    <img src="images/gallery-2.jpg" alt="Coding Setup">
+                    <div class="gallery-overlay"><span>Late Night Coding</span></div>
+                </div>
+                <div class="gallery-item">
+                    <!-- ADD GALLERY PHOTO 3 HERE -->
+                    <img src="images/gallery-3.jpg" alt="3D Render Experiment">
+                    <div class="gallery-overlay"><span>3D Modeling</span></div>
+                </div>
+                <div class="gallery-item">
+                    <!-- ADD GALLERY PHOTO 4 HERE -->
+                    <img src="images/gallery-4.jpg" alt="Tech Event">
+                    <div class="gallery-overlay"><span>Tech Community</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 7: Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="section-header">
+                <span class="section-tag">Connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+            </div>
+            <div class="contact-container-3d">
+                <div class="contact-details">
+                    <h3>Let's Build Something Amazing</h3>
+                    <p>Whether you have a question about my Computer Science projects, want to collaborate on a 3D website, or just want to say hello, feel free to send a message.</p>
+                    <ul class="contact-list">
+                        <li><strong>Name:</strong> Mohammad Asim Haidari</li>
+                        <li><strong>Role:</strong> 1st Year CS Student</li>
+                        <li><strong>Email:</strong> contact@asimhaidari.com</li>
+                    </ul>
+                </div>
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Project collaboration / Question" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary-3d">Send Message</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <div class="footer-logo">ASIM<span>.3D</span></div>
+            <p>&copy; 2026 Mohammad Asim Haidari. All Rights Reserved. | 1st Year Computer Science Student</p>
+            <div class="social-links">
+                <a href="#">GitHub</a>
+                <a href="#">LinkedIn</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Optional External JS file for 3D interactions -->
+    <script src="script.js"></script>
+</body>
+</html>
