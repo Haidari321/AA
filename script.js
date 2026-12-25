@@ -222,3 +222,29 @@ if (contactForm) {
         contactForm.reset();
     });
 }
+/* =========================================
+   5. LETTER-BY-LETTER GOLD HOVER ANIMATION
+========================================= */
+function applyLetterHoverEffect(selector) {
+    const element = document.querySelector(selector);
+    if (!element) return;
+
+    const text = element.textContent;
+    element.textContent = '';
+
+    for (let char of text) {
+        const span = document.createElement('span');
+        if (char === ' ') {
+            span.innerHTML = '&nbsp;';
+        } else {
+            span.textContent = char;
+            span.classList.add('magic-letter');
+        }
+        element.appendChild(span);
+    }
+}
+
+// Apply to your main name and header logo
+applyLetterHoverEffect('.hero-title .highlight');
+applyLetterHoverEffect('.logo-text');
+
