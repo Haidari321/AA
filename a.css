@@ -700,3 +700,60 @@ box-shadow: 0 0 10px var(--primary-neon);
     }
 }
 
+/* =========================================
+   OPTIMIZED IMAGE SIZES FOR PROJECTS & GALLERY
+========================================= */
+
+/* 1. Project Cards Image Sizing */
+.projects-grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.project-img-wrapper {
+    width: 100%;
+    height: 175px; /* Compact & clean height for desktop */
+    overflow: hidden;
+    border-bottom: 1px solid var(--border-glass);
+}
+
+.project-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* 2. Gallery Cards Image Sizing */
+.gallery-grid-3d {
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 18px;
+}
+
+.gallery-item {
+    height: 190px; /* Balanced square-like thumbnail size */
+    border-radius: 14px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* 3. Mobile Adjustments for Images */
+@media (max-width: 600px) {
+    .project-img-wrapper {
+        height: 160px;
+    }
+
+    .gallery-grid-3d {
+        grid-template-columns: repeat(2, 1fr); /* 2 compact photos per row on mobile */
+        gap: 12px;
+    }
+
+    .gallery-item {
+        height: 145px;
+    }
+}
